@@ -11,6 +11,7 @@ I study computer science at Ohlone College and build tools for testing and super
 | **Edge Labs** | A workspace for coordinating AI coding agents, reviewing their changes, and keeping test evidence and approvals alongside each run. In active development; code is private. |
 | [**Forge Runner**](https://github.com/NeelGBhat/forge-runner) | A Python runner for approved coding-agent jobs, with isolated Git worktrees and time-limited execution. |
 | [**Agent Benchmark Lab**](https://github.com/NeelGBhat/agent-benchmark-lab) | A FastAPI app for giving agents the same tasks and comparing results with weighted rubrics. |
+| [**Beacon**](https://github.com/NeelGBhat/beacon) | A Next.js research tool for product managers. It searches public sources, writes a structured brief, and links every finding to the source behind it. |
 | [**Sayable**](https://github.com/NeelGBhat/sayable) | A Next.js site with a browser-based tool that flags PDF structure issues without uploading the file. |
 | [**BetterDesk**](https://github.com/NeelGBhat/betterdesk) | A prototype that lets service businesses try an inquiry and follow-up workflow with sample data. |
 | [**Troop 163 & 2163**](https://github.com/NeelGBhat/troop163-milpitas) | A website for the Scout troops I grew up in, with trip stories and information for new families. |
