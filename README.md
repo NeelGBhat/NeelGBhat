@@ -4,10 +4,17 @@ I study computer science at Ohlone College and build tools for testing and super
 
 [LinkedIn](https://www.linkedin.com/in/neelgbhat/)
 
+## Latest: Second Opinion
+
+[![Second Opinion: check your hospital bill before you pay it](https://raw.githubusercontent.com/NeelGBhat/second-opinion-build4all/main/docs/gallery/01-hero.png)](https://second-opinion-build4all.vercel.app)
+
+Hospitals have to publish their prices, but Washington Hospital's file has 523,835 rows. [**Second Opinion**](https://github.com/NeelGBhat/second-opinion-build4all) reads an itemized hospital bill in the browser, checks each line's math and the hospital's own published prices, shows how it got every result, and drafts a letter for the billing office in English or Spanish. I built it for the BUILD 4 ALL hackathon in December 2026. [Try it](https://second-opinion-build4all.vercel.app) with the sample bill; nothing you enter is uploaded.
+
 ## Selected work
 
 | Project | What I built |
 | :--- | :--- |
+| [**Second Opinion**](https://github.com/NeelGBhat/second-opinion-build4all) | A Next.js tool that checks a hospital bill line by line against the hospital's published prices and drafts the questions to ask. It runs in the browser, in English and Spanish. |
 | **Edge Labs** | A workspace for coordinating AI coding agents, reviewing their changes, and keeping test evidence and approvals alongside each run. In active development; code is private. |
 | [**Forge Runner**](https://github.com/NeelGBhat/forge-runner) | A Python runner for approved coding-agent jobs, with isolated Git worktrees and time-limited execution. |
 | [**Agent Benchmark Lab**](https://github.com/NeelGBhat/agent-benchmark-lab) | A FastAPI app for giving agents the same tasks and comparing results with weighted rubrics. |
